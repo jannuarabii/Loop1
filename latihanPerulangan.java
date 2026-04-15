@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class loop1 {
+public class latihanPerulangan {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
